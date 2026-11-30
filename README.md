@@ -90,6 +90,7 @@ A collection of Docker Compose for quickly spinning up development environments 
   - [Official Site](https://prometheus.io/)
 
 - **[Uptime Kuma](./monitoring/UptimeKuma/)** - Self-hosted uptime monitoring
+- **[SiteWatcher](./monitoring/SiteWatcher/)** - Website uptime, response-time, TLS and domain expiry monitoring
   - [Official Site](https://uptime.kuma.pet/)
   
 - **[Seq](./logging/SeqLog/)** - Structured log server
