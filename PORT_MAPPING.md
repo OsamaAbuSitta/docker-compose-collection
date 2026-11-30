@@ -104,6 +104,7 @@ This document provides a comprehensive list of all services and their default po
 | Grafana | Monitoring | 3000 | HTTP | GRAFANA_PORT | Conflicts with Metabase |
 | Prometheus | Monitoring | 9090 | HTTP | PROMETHEUS_PORT | |
 | Uptime Kuma | Monitoring | 3001 | HTTP | UPTIMEKUMA_PORT | |
+| SiteWatcher | Monitoring | 18080 | HTTP | SITEWATCHER_PORT | Loopback only |
 | **Network** |
 | Speedtest Tracker | Network | 8080 | HTTP | SPEEDTEST_PORT | Common port - conflicts likely |
 | **Notes** |
